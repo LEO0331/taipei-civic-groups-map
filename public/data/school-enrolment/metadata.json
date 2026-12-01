@@ -1,0 +1,19 @@
+{
+  "source": "臺北市各級學校學生數",
+  "sourceUrl": "https://data.taipei/dataset/detail?id=f439f682-99d9-4054-b1c7-abecc998de10",
+  "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=2972a479-9aae-4704-bbe2-fb057e5f6f0e",
+  "sourceFileUpdatedAt": "2026-11-16T15:57:00+08:00",
+  "sourceFields": [
+    "項次",
+    "民國年",
+    "高級中等學校學生數【人】",
+    "國民中學學生數【人】",
+    "國民小學學生數【人】"
+  ],
+  "encoding": "CP950 / Big5-compatible",
+  "recordCount": 12,
+  "periodType": "academic_year",
+  "yearSystem": "ROC",
+  "unit": "persons",
+  "geographicScope": "Taipei citywide"
+}

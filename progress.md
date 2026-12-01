@@ -2,6 +2,12 @@
 
 ## Current State
 
+- Latest task (2026-12-01, Asia/Taipei): add only school enrolment using the existing statistics-analysis format, then commit and push.
+- Implementation baseline: `origin/main@f78b47a` in isolated worktree `.codex-worktrees/school-enrolment`, branch `codex/school-enrolment`; the original old checkout and local research notes are preserved.
+- School enrolment is implemented and verified: 12 academic years (ROC 103–114), exact Big5 source values retained, official file date 2026-11-16. Schema/release/quality guards passed; Node 22 typecheck, 231 unit tests, build and 402.94/116.98 kB budget passed. Full pinned Linux desktop/mobile Playwright: 201 passed / 1 expected skip / 0 failures, including all 12 visual baselines. Catalogue now has 158 routes/views; Data Trust is 120 directories / 69 dated / 51 unknown / 0 fallback. See `docs/school-enrolment-verification-2026-12-01.md`. Requested delivery is commit and push to main; deployment is not claimed.
+
+### Previous task state
+
 - Last updated: 2026-11-04 (Asia/Taipei).
 - Active task: verified release-closure corrections on `codex/fix-civic-release-closure`: owned service-worker cleanup, restored official hearing/senior snapshots and deployed runtime notices.
 - Base: current `origin/main@e392a5bebf4f3137374268e862792aed7f7376e0`; PRs #68–#70 merged externally. This correction branch is commit/push only; no merge or deployment.

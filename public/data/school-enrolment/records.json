@@ -1,0 +1,182 @@
+[
+  {
+    "id": "school-enrolment-1",
+    "sourceValues": {
+      "項次": "1",
+      "民國年": "103",
+      "高級中等學校學生數【人】": "117928",
+      "國民中學學生數【人】": "80483",
+      "國民小學學生數【人】": "121218"
+    },
+    "rocYear": "103",
+    "academicYear": 103,
+    "seniorHigh": 117928,
+    "juniorHigh": 80483,
+    "elementary": 121218
+  },
+  {
+    "id": "school-enrolment-2",
+    "sourceValues": {
+      "項次": "2",
+      "民國年": "104",
+      "高級中等學校學生數【人】": "112341",
+      "國民中學學生數【人】": "75015",
+      "國民小學學生數【人】": "118471"
+    },
+    "rocYear": "104",
+    "academicYear": 104,
+    "seniorHigh": 112341,
+    "juniorHigh": 75015,
+    "elementary": 118471
+  },
+  {
+    "id": "school-enrolment-3",
+    "sourceValues": {
+      "項次": "3",
+      "民國年": "105",
+      "高級中等學校學生數【人】": "108182",
+      "國民中學學生數【人】": "69178",
+      "國民小學學生數【人】": "116496"
+    },
+    "rocYear": "105",
+    "academicYear": 105,
+    "seniorHigh": 108182,
+    "juniorHigh": 69178,
+    "elementary": 116496
+  },
+  {
+    "id": "school-enrolment-4",
+    "sourceValues": {
+      "項次": "4",
+      "民國年": "106",
+      "高級中等學校學生數【人】": "103697",
+      "國民中學學生數【人】": "66746",
+      "國民小學學生數【人】": "115679"
+    },
+    "rocYear": "106",
+    "academicYear": 106,
+    "seniorHigh": 103697,
+    "juniorHigh": 66746,
+    "elementary": 115679
+  },
+  {
+    "id": "school-enrolment-5",
+    "sourceValues": {
+      "項次": "5",
+      "民國年": "107",
+      "高級中等學校學生數【人】": "96950",
+      "國民中學學生數【人】": "64651",
+      "國民小學學生數【人】": "118097"
+    },
+    "rocYear": "107",
+    "academicYear": 107,
+    "seniorHigh": 96950,
+    "juniorHigh": 64651,
+    "elementary": 118097
+  },
+  {
+    "id": "school-enrolment-6",
+    "sourceValues": {
+      "項次": "6",
+      "民國年": "108",
+      "高級中等學校學生數【人】": "90149",
+      "國民中學學生數【人】": "64558",
+      "國民小學學生數【人】": "120623"
+    },
+    "rocYear": "108",
+    "academicYear": 108,
+    "seniorHigh": 90149,
+    "juniorHigh": 64558,
+    "elementary": 120623
+  },
+  {
+    "id": "school-enrolment-7",
+    "sourceValues": {
+      "項次": "7",
+      "民國年": "109",
+      "高級中等學校學生數【人】": "86250",
+      "國民中學學生數【人】": "65349",
+      "國民小學學生數【人】": "122605"
+    },
+    "rocYear": "109",
+    "academicYear": 109,
+    "seniorHigh": 86250,
+    "juniorHigh": 65349,
+    "elementary": 122605
+  },
+  {
+    "id": "school-enrolment-8",
+    "sourceValues": {
+      "項次": "8",
+      "民國年": "110",
+      "高級中等學校學生數【人】": "83039",
+      "國民中學學生數【人】": "65268",
+      "國民小學學生數【人】": "125093"
+    },
+    "rocYear": "110",
+    "academicYear": 110,
+    "seniorHigh": 83039,
+    "juniorHigh": 65268,
+    "elementary": 125093
+  },
+  {
+    "id": "school-enrolment-9",
+    "sourceValues": {
+      "項次": "9",
+      "民國年": "111",
+      "高級中等學校學生數【人】": "81481",
+      "國民中學學生數【人】": "63593",
+      "國民小學學生數【人】": "127285"
+    },
+    "rocYear": "111",
+    "academicYear": 111,
+    "seniorHigh": 81481,
+    "juniorHigh": 63593,
+    "elementary": 127285
+  },
+  {
+    "id": "school-enrolment-10",
+    "sourceValues": {
+      "項次": "10",
+      "民國年": "112",
+      "高級中等學校學生數【人】": "80725",
+      "國民中學學生數【人】": "62422",
+      "國民小學學生數【人】": "127398"
+    },
+    "rocYear": "112",
+    "academicYear": 112,
+    "seniorHigh": 80725,
+    "juniorHigh": 62422,
+    "elementary": 127398
+  },
+  {
+    "id": "school-enrolment-11",
+    "sourceValues": {
+      "項次": "11",
+      "民國年": "113",
+      "高級中等學校學生數【人】": "80200",
+      "國民中學學生數【人】": "64808",
+      "國民小學學生數【人】": "122987"
+    },
+    "rocYear": "113",
+    "academicYear": 113,
+    "seniorHigh": 80200,
+    "juniorHigh": 64808,
+    "elementary": 122987
+  },
+  {
+    "id": "school-enrolment-12",
+    "sourceValues": {
+      "項次": "12",
+      "民國年": "114",
+      "高級中等學校學生數【人】": "78959",
+      "國民中學學生數【人】": "68231",
+      "國民小學學生數【人】": "117650"
+    },
+    "rocYear": "114",
+    "academicYear": 114,
+    "seniorHigh": 78959,
+    "juniorHigh": 68231,
+    "elementary": 117650
+  }
+]

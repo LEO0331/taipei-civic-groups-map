@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetDirectoryCount": 119,
-  "datedDatasetCount": 68,
+  "datasetDirectoryCount": 120,
+  "datedDatasetCount": 69,
   "unknownDateDatasetCount": 51,
   "fetchFallbackDatasetCount": 0,
   "datasetsWithSourceDates": [
@@ -67,6 +67,7 @@
     "registered-postpartum-care-institutions",
     "rehabilitation-medicine-institutions",
     "rotavirus-vaccine-subsidy-providers",
+    "school-enrolment",
     "schoolchild-dental-preventive-care-providers",
     "taipei-cultural-heritage-assets",
     "tb-contact-screening-partner-providers",

@@ -33,6 +33,7 @@ const explicitFamilyByDataset: Record<string, UiFamily> = {
   procurement: UI_FAMILIES.recordsAnalysis,
 
   alternativeServiceReserveStatistics: UI_FAMILIES.statisticsAnalysis,
+  schoolEnrolment: UI_FAMILIES.statisticsAnalysis,
   mayorCeremonialGiftStatistics: UI_FAMILIES.statisticsAnalysis,
   healthcareWelfareBudget: UI_FAMILIES.statisticsAnalysis,
   sportsPublicParticipation: UI_FAMILIES.statisticsAnalysis,

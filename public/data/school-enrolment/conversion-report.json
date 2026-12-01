@@ -1,0 +1,18 @@
+{
+  "source": "臺北市各級學校學生數",
+  "encoding": "CP950 / Big5-compatible",
+  "sourceFields": [
+    "項次",
+    "民國年",
+    "高級中等學校學生數【人】",
+    "國民中學學生數【人】",
+    "國民小學學生數【人】"
+  ],
+  "inputRows": 12,
+  "outputRecords": 12,
+  "sourceSha256": "e4979f468ec59433e5bd291558c58fdc778a5724d548ce4d46701969cebd3caa",
+  "duplicateYears": [],
+  "invalidYears": [],
+  "invalidCounts": [],
+  "missingCounts": []
+}

@@ -193,6 +193,7 @@ export function getCatalogueItems(language: CatalogueLanguage): Array<[string, s
   tabs.splice(35, 0, ['psychiatricClinics', language === 'zh' ? '臺北市精神科診所' : 'Taipei Psychiatric Clinics']);
   tabs.splice(36, 0, ['licensedAssistedReproductionInstitutions', language === 'zh' ? '特約人工生殖機構名單' : 'Licensed Assisted Reproduction Institutions']);
   tabs.splice(37, 0, ['childYouthResidentialPlacementInstitutions', language === 'zh' ? '兒童及少年安置機構' : 'Child and Youth Residential Placement Institutions']);
+  tabs.push(['schoolEnrolment', language === 'zh' ? '各級學校學生數' : 'School Enrolment']);
   const displayedTabs = language === 'zh' ? tabs.map(([id, label]) => [id, zhTabLabels[id] ?? label] as [string, string]) : tabs;
   return displayedTabs;
 }

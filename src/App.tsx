@@ -88,6 +88,7 @@ const HomeNursingInstitutionsModule = lazy(() => import('./HomeNursingInstitutio
 const OptometryInstitutionsModule = lazy(() => import('./OptometryInstitutionsModule'));
 const GeneralChineseMedicineInstitutionsModule = lazy(() => import('./GeneralChineseMedicineInstitutionsModule'));
 const AlternativeServiceReserveStatisticsModule = lazy(() => import('./AlternativeServiceReserveStatisticsModule'));
+const SchoolEnrolmentModule = lazy(() => import('./SchoolEnrolmentModule'));
 const MedicalLaboratoriesModule = lazy(() => import('./MedicalLaboratoriesModule'));
 const SeniorCarePolicyDashboard = lazy(() => import('./SeniorCarePolicyDashboard'));
 const CommunityCareServiceSitesModule = lazy(() => import('./CommunityCareServiceSitesModule'));
@@ -938,6 +939,7 @@ export default function App() {
       {tab === 'optometryInstitutions' && <OptometryInstitutionsModule language={language} />}
       {tab === 'generalChineseMedicineInstitutions' && <GeneralChineseMedicineInstitutionsModule language={language} />}
       {tab === 'alternativeServiceReserveStatistics' && <AlternativeServiceReserveStatisticsModule language={language} />}
+      {tab === 'schoolEnrolment' && <SchoolEnrolmentModule language={language} />}
       {tab === 'medicalLaboratories' && <MedicalLaboratoriesModule language={language} />}
       {tab === 'seniorCarePolicy' && <SeniorCarePolicyDashboard language={language} />}
       {tab === 'communityCareServiceSites' && <CommunityCareServiceSitesModule language={language} />}

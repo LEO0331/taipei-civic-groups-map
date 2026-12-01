@@ -1,4 +1,14 @@
-# Session handoff — verified release-closure corrections
+# Session handoff — school enrolment
+
+Updated 2026-12-01 (Asia/Taipei).
+
+- User requested only school enrolment in the existing dashboard format, with commit and push.
+- Implementation is in `D:/Practice/taipei-civic-groups-map/.codex-worktrees/school-enrolment`, branch `codex/school-enrolment`, based on current `origin/main@f78b47a`. The original checkout remains on its old local baseline with research notes preserved.
+- Complete: 12 official academic-year rows (ROC 103–114), source-preserving conversion, focused fetch/release commands, bilingual statistics module, catalogue and Data Trust integration.
+- Verification: schema/release/quality guards, Node 22 typecheck, 231 unit tests, build, budget and full pinned Linux browser suite passed (201 passes / 1 expected skip, including all 12 visual baselines). See `docs/school-enrolment-verification-2026-12-01.md`.
+- Delivery target is a fast-forward push to `main`. Confirm the exact remote commit from Git before further work; no completed Pages deployment is claimed here. No further dataset implementation is required.
+
+## Historical handoff — release-closure corrections
 
 Updated 2026-11-04 (Asia/Taipei). Branch: `codex/fix-civic-release-closure`; base: `e392a5bebf4f3137374268e862792aed7f7376e0`. Commit/push only; no new PR, merge or deployment is performed for this correction scope.
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetDirectoryCount": 119,
-  "datedDatasetCount": 68,
+  "datasetDirectoryCount": 120,
+  "datedDatasetCount": 69,
   "fetchFallbackDatasetCount": 0,
   "entries": [
     {
@@ -505,6 +505,12 @@
       "fetchStatus": "current",
       "sourceName": "臺北市輪狀病毒疫苗補助特約院所名單",
       "sourceUpdatedAt": "2026-01-07T11:53:36+08:00"
+    },
+    {
+      "id": "school-enrolment",
+      "sourceName": "臺北市各級學校學生數",
+      "sourceUpdatedAt": "2026-11-16T15:57:00+08:00",
+      "fetchStatus": "current"
     },
     {
       "id": "schoolchild-dental-preventive-care-providers",

@@ -46,8 +46,10 @@ test('requires an explicit valid audit date', () => {
 test('checked-in 2026-09-22 audit is reproducible from the trust manifest', async () => {
   const manifest = JSON.parse(await readFile('public/data/data-trust-manifest.json', 'utf8'));
   const checkedIn = JSON.parse(await readFile('public/data/data-freshness-audit.json', 'utf8'));
+  // School enrolment was admitted on 2026-12-01, after this historical audit.
+  const historicalEntries = manifest.entries.filter((entry: { id: string }) => entry.id !== 'school-enrolment');
   assert.deepEqual(
-    buildFreshnessAudit(manifest.entries, manifest.datasetDirectoryCount, '2026-09-22'),
+    buildFreshnessAudit(historicalEntries, historicalEntries.length, '2026-09-22'),
     checkedIn,
   );
 });

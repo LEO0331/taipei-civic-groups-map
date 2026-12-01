@@ -1,6 +1,14 @@
 {
   "features": [
     {
+      "id": "school-enrolment",
+      "name": "Taipei school enrolment statistics",
+      "description": "Add the official citywide academic-year student counts in the existing statistics-analysis format, preserving source fields and distinguishing academic years from file dates.",
+      "dependencies": ["maintenance-harness"],
+      "status": "done",
+      "evidence": "2026-12-01: Added only school enrolment in the existing statistics format: 12 original rows, ROC academic years 103–114, bilingual catalogue/views/filtering/CSV and source-dated Data Trust. Schema/release/quality guards passed. Node 22 typecheck, 231 unit tests, build, 402.94/116.98 kB budget and full pinned Linux Playwright (201 passed, 1 expected skip, all 12 visual baselines) passed. No sibling dashboard, dependency or analytical-boundary changes. See docs/school-enrolment-verification-2026-12-01.md."
+    },
+    {
       "id": "maintenance-security-hardening-2026-11-13",
       "name": "CSV, Pages permissions, and release download hardening",
       "description": "Protect directory CSV cells, scope Pages and OIDC write permissions to deployment, and constrain automated upstream downloads.",

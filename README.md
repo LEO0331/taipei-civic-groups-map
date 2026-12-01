@@ -9,7 +9,7 @@ A bilingual guide to selected Taipei public records. Browse source-recorded dire
 
 ## Explore public records with context
 
-- Search a catalogue of 157 routes/views across health, care, work, culture, city services, animals, and comparison topics.
+- Search a catalogue of 158 routes/views across health, care, work, culture, city services, animals, and comparison topics.
 - Filter each directory using its source-recorded fields, inspect source details, export filtered CSV data, and open an external address lookup where the source provides one.
 - Share a dataset and language through the URL; language, Back/Forward navigation, and keyboard tabs work across desktop and mobile.
 - See a consistent Data Trust panel that explains the local snapshot, its available source date, and any refresh fallback.
@@ -20,7 +20,7 @@ The interface uses six purposeful presentation families—healthcare standard, r
 
 This dashboard presents generated local snapshots of public records. A listed organization, institution, address, phone number, or historical administrative record does **not** establish current availability, eligibility, appointment capacity, prices, quality, safety, legal status, compliance, suitability, or a recommendation.
 
-Checked-in Data Trust evidence now tracks 119 static directories: 68 have a readable source date, 51 remain unknown, and none is marked as a reused-snapshot fallback. Unknown dates are shown as unknown rather than estimated. The final Cycle 3 release verification is still pending; see the [Cycle 3 verification note](docs/post-demo-cycle-3-verification-2026-09-22.md). Opening an external map lookup shares the selected address with that map provider.
+Checked-in Data Trust evidence now tracks 120 static directories: 69 have a readable source date, 51 remain unknown, and none is marked as a reused-snapshot fallback. Unknown dates are shown as unknown rather than estimated. The final Cycle 3 release verification is still pending; see the [Cycle 3 verification note](docs/post-demo-cycle-3-verification-2026-09-22.md). Opening an external map lookup shares the selected address with that map provider.
 
 ## Current demo baseline
 

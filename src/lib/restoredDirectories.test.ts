@@ -37,5 +37,5 @@ test('restored directory source dates remain unknown and the original trust univ
   const recovered = manifest.entries.filter((entry: { id: string }) => ['hearing-centers', 'senior-services'].includes(entry.id));
   assert.equal(recovered.length, 2);
   assert.ok(recovered.every((entry: { sourceUpdatedAt?: string }) => !entry.sourceUpdatedAt));
-  assert.equal(manifest.entries.length - recovered.length, 117);
+  assert.equal(manifest.entries.filter((entry: { id: string }) => entry.id !== 'school-enrolment').length - recovered.length, 117);
 });

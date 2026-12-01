@@ -33,9 +33,11 @@ datasetCategoryById.oralMaxillofacialSurgeryFacilities = 'health';
 datasetCategoryById.radiologyDiagnosticFacilities = 'health';
 datasetCategoryById.anatomicalPathologyInstitutions = 'health';
 datasetCategoryById.childPreventiveHealthcareFacilities = 'health';
+datasetCategoryById.schoolEnrolment = 'learning';
 
 
 export const datasetSearchKeywords: Record<string, string[]> = {
+  schoolEnrolment: ['學生數', '學年度', '國小', '國中', '高中', 'school enrolment', 'school enrollment', 'student counts', 'academic year'],
   seniorCarePolicy: ['政策10', '尚未布建', '高齡', '社區照顧', 'policy 10', 'senior', 'unbuilt', 'evidence review'],
   vaccinationProviders: ['疫苗', '預防針', '接種', 'vaccination', 'vaccine', 'immunization', 'immunisation'],
   hpvProviders: ['疫苗', '預防針', '接種', '子宮頸癌', 'hpv', 'human papillomavirus', 'vaccination', 'vaccine'],
